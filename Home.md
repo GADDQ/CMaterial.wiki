@@ -4,6 +4,6 @@ CMaterial is committed to providing a great development experience. To fully enj
 
 ---
 
-感谢你使用 CMaterial！
+感谢您使用 CMaterial！
 
-CMaterial 致力于提供良好的开发体验，为了确保你可以充分享受开发的便利性和强大功能，请确保你完整阅读了 CMaterial 的文档。
+CMaterial 致力于提供良好的开发体验，为了确保您可以充分享受开发的便利性和强大功能，请确保您完整阅读了 CMaterial 的文档。
